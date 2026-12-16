@@ -1,24 +1,24 @@
 [
   {
     "name": "bare-fetch-openai",
-    "default_raw_kib": 0.62,
-    "default_gzip_kib": 0.4,
-    "minified_raw_kib": 0.43,
-    "minified_gzip_kib": 0.33,
-    "esbuild_min_bytes": 394,
+    "default_raw_kib": 1.14,
+    "default_gzip_kib": 0.62,
+    "minified_raw_kib": 0.72,
+    "minified_gzip_kib": 0.49,
+    "esbuild_min_bytes": 584,
     "by_pkg_bytes": {
-      "(user)": 372
+      "(user)": 539
     }
   },
   {
     "name": "bare-fetch-both",
-    "default_raw_kib": 1.22,
-    "default_gzip_kib": 0.6,
-    "minified_raw_kib": 0.9,
-    "minified_gzip_kib": 0.51,
-    "esbuild_min_bytes": 873,
+    "default_raw_kib": 1.81,
+    "default_gzip_kib": 0.84,
+    "minified_raw_kib": 1.2,
+    "minified_gzip_kib": 0.67,
+    "esbuild_min_bytes": 1084,
     "by_pkg_bytes": {
-      "(user)": 851
+      "(user)": 1062
     }
   },
   {

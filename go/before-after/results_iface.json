@@ -1,0 +1,32 @@
+[
+  {
+    "name": "openai-v4.8.0+tpl+iface",
+    "default_bytes": 65453461,
+    "stripped_bytes": 46227616
+  },
+  {
+    "name": "openai-v4.11.0+tpl+iface",
+    "default_bytes": 53217826,
+    "stripped_bytes": 36888736
+  },
+  {
+    "name": "anthropic-v2.22.0+tpl+iface",
+    "default_bytes": 46807024,
+    "stripped_bytes": 32125088
+  },
+  {
+    "name": "anthropic-v2.23.0+tpl+iface",
+    "default_bytes": 40782944,
+    "stripped_bytes": 28287136
+  },
+  {
+    "name": "both-before+tpl+iface",
+    "default_bytes": 99974000,
+    "stripped_bytes": 69890208
+  },
+  {
+    "name": "both-after+tpl+iface",
+    "default_bytes": 81323697,
+    "stripped_bytes": 56451232
+  }
+]

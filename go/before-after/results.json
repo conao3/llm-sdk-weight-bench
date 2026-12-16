@@ -1,0 +1,107 @@
+[
+  {
+    "name": "bare-http",
+    "default_bytes": 9784705,
+    "stripped_bytes": 6639776,
+    "build_default_s": 3.64,
+    "build_stripped_s": 0.33
+  },
+  {
+    "name": "bare-http+tpl",
+    "default_bytes": 12670840,
+    "stripped_bytes": 8659104,
+    "build_default_s": 0.99,
+    "build_stripped_s": 0.36
+  },
+  {
+    "name": "openai-v4.8.0",
+    "default_bytes": 38604121,
+    "stripped_bytes": 27041952,
+    "build_default_s": 27.87,
+    "build_stripped_s": 0.99
+  },
+  {
+    "name": "openai-v4.8.0+tpl",
+    "default_bytes": 45161025,
+    "stripped_bytes": 31486112,
+    "build_default_s": 2.5,
+    "build_stripped_s": 1.07
+  },
+  {
+    "name": "openai-v4.9.0",
+    "default_bytes": 31705090,
+    "stripped_bytes": 21180576,
+    "build_default_s": 23.94,
+    "build_stripped_s": 0.82
+  },
+  {
+    "name": "openai-v4.11.0",
+    "default_bytes": 28432154,
+    "stripped_bytes": 19288224,
+    "build_default_s": 30.1,
+    "build_stripped_s": 1.05
+  },
+  {
+    "name": "openai-v4.11.0+tpl",
+    "default_bytes": 34978690,
+    "stripped_bytes": 23732384,
+    "build_default_s": 2.43,
+    "build_stripped_s": 0.82
+  },
+  {
+    "name": "anthropic-v2.22.0",
+    "default_bytes": 18493545,
+    "stripped_bytes": 12488864,
+    "build_default_s": 26.09,
+    "build_stripped_s": 0.73
+  },
+  {
+    "name": "anthropic-v2.22.0+tpl",
+    "default_bytes": 27469510,
+    "stripped_bytes": 18489504,
+    "build_default_s": 2.41,
+    "build_stripped_s": 0.8
+  },
+  {
+    "name": "anthropic-v2.23.0",
+    "default_bytes": 13343237,
+    "stripped_bytes": 9093280,
+    "build_default_s": 18.43,
+    "build_stripped_s": 0.7
+  },
+  {
+    "name": "anthropic-v2.23.0+tpl",
+    "default_bytes": 19382216,
+    "stripped_bytes": 13234336,
+    "build_default_s": 2.56,
+    "build_stripped_s": 0.71
+  },
+  {
+    "name": "both-before",
+    "default_bytes": 50909787,
+    "stripped_bytes": 35143840,
+    "build_default_s": 35.33,
+    "build_stripped_s": 1.48
+  },
+  {
+    "name": "both-before+tpl",
+    "default_bytes": 61036936,
+    "stripped_bytes": 41959584,
+    "build_default_s": 4.79,
+    "build_stripped_s": 1.72
+  },
+  {
+    "name": "both-after",
+    "default_bytes": 32012238,
+    "stripped_bytes": 21721248,
+    "build_default_s": 23.17,
+    "build_stripped_s": 2.07
+  },
+  {
+    "name": "both-after+tpl",
+    "default_bytes": 41190835,
+    "stripped_bytes": 27951264,
+    "build_default_s": 7.71,
+    "build_stripped_s": 1.53
+  }
+]
