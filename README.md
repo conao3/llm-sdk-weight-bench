@@ -22,12 +22,23 @@ Reproducible binary and bundle size benchmarks for OpenAI, Anthropic, Google Gen
    ```sh
    cd go/direct-equiv && CGO_ENABLED=0 go test -v -count=1 .
    ```
-4. Before/after SDK versions (`go/before-after/`) and direct sub-service size comparison (`go/direct-size/`):
-   - Each subdirectory under `go/before-after/` has locked `go.mod` / `go.sum` and `main.go` (`results.json`, `results_iface.json`).
-   - `go/direct-size/` compares `client_unrelated.go` vs `direct_unrelated.go` (`sizes.txt`).
+4. Before/after SDK versions (`go/before-after/`):
+   ```sh
+   for d in go/before-after/*/; do
+     (cd "$d" && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -o bin_default . && wc -c bin_default)
+   done
+   ```
+5. Direct sub-service vs `NewClient` size comparison (`go/direct-size/`):
+   ```sh
+   cd go/direct-size
+   for f in client_unrelated direct_unrelated; do
+     CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -o "bin_$f" "$f.go" && wc -c "bin_$f"
+   done
+   ```
 
 ### TypeScript / Cloudflare Workers (`wrangler 4.174.0`, `esbuild 0.27.3`)
 
+Note: `ts/run_ts.py` regenerates `ts/cases/` from embedded templates before running `wrangler` and `esbuild`.
 ```sh
 cd ts && pnpm install --frozen-lockfile && python3 run_ts.py
 ```
