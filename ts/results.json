@@ -1,0 +1,221 @@
+[
+  {
+    "name": "bare-fetch-openai",
+    "default_raw_kib": 0.62,
+    "default_gzip_kib": 0.4,
+    "minified_raw_kib": 0.43,
+    "minified_gzip_kib": 0.33,
+    "esbuild_min_bytes": 394,
+    "by_pkg_bytes": {
+      "(user)": 372
+    }
+  },
+  {
+    "name": "bare-fetch-both",
+    "default_raw_kib": 1.22,
+    "default_gzip_kib": 0.6,
+    "minified_raw_kib": 0.9,
+    "minified_gzip_kib": 0.51,
+    "esbuild_min_bytes": 873,
+    "by_pkg_bytes": {
+      "(user)": 851
+    }
+  },
+  {
+    "name": "openai-sdk",
+    "default_raw_kib": 966.71,
+    "default_gzip_kib": 159.34,
+    "minified_raw_kib": 365.0,
+    "minified_gzip_kib": 91.21,
+    "esbuild_min_bytes": 347468,
+    "by_pkg_bytes": {
+      "openai": 346686,
+      "(user)": 165
+    },
+    "sdk_sub_bytes": {
+      "core/lib": 251447,
+      "resources/admin": 33200,
+      "resources/beta": 29189,
+      "resources/vector-stores": 4182,
+      "resources/fine-tuning": 3093,
+      "resources/webhooks": 2429,
+      "resources/skills": 2320,
+      "resources/audio": 2235,
+      "resources/evals": 1999,
+      "resources/containers": 1884
+    }
+  },
+  {
+    "name": "anthropic-sdk",
+    "default_raw_kib": 1346.22,
+    "default_gzip_kib": 222.03,
+    "minified_raw_kib": 472.61,
+    "minified_gzip_kib": 103.34,
+    "esbuild_min_bytes": 455722,
+    "by_pkg_bytes": {
+      "@anthropic-ai/sdk": 432069,
+      "@opentelemetry/api": 10006,
+      "fast-sha256": 6200,
+      "@stablelib/base64": 3523,
+      "standardwebhooks": 3013,
+      "(user)": 258
+    },
+    "sdk_sub_bytes": {
+      "core/lib": 203422,
+      "resources/beta": 171856,
+      "resources/organization": 39724,
+      "resources/messages": 6730,
+      "resources/skills": 2929,
+      "resources/user-profiles": 2650,
+      "resources/shared.mjs": 2252,
+      "resources/files.mjs": 1885,
+      "resources/models.mjs": 621,
+      "resources/index.mjs": 0
+    }
+  },
+  {
+    "name": "google-genai-sdk",
+    "default_raw_kib": 1089.32,
+    "default_gzip_kib": 140.69,
+    "minified_raw_kib": 478.92,
+    "minified_gzip_kib": 92.74,
+    "esbuild_min_bytes": 462981,
+    "by_pkg_bytes": {
+      "@google/genai": 456475,
+      "retry": 3537,
+      "p-retry": 1032,
+      "(user)": 181
+    }
+  },
+  {
+    "name": "openai+anthropic-sdk",
+    "default_raw_kib": 2314.24,
+    "default_gzip_kib": 380.52,
+    "minified_raw_kib": 837.57,
+    "minified_gzip_kib": 193.47,
+    "esbuild_min_bytes": 803261,
+    "by_pkg_bytes": {
+      "@anthropic-ai/sdk": 432402,
+      "openai": 347042,
+      "@opentelemetry/api": 10007,
+      "fast-sha256": 6183,
+      "@stablelib/base64": 3523,
+      "standardwebhooks": 3013,
+      "(user)": 437
+    },
+    "sdk_sub_bytes": {
+      "core/lib": 455456,
+      "resources/beta": 201084,
+      "resources/organization": 39738,
+      "resources/admin": 33235,
+      "resources/messages": 6731,
+      "resources/skills": 5252,
+      "resources/vector-stores": 4182,
+      "resources/fine-tuning": 3094,
+      "resources/files.mjs": 2738,
+      "resources/user-profiles": 2652
+    }
+  },
+  {
+    "name": "all-three-official",
+    "default_raw_kib": 3403.99,
+    "default_gzip_kib": 520.17,
+    "minified_raw_kib": 1317.31,
+    "minified_gzip_kib": 285.8,
+    "esbuild_min_bytes": 1267029,
+    "by_pkg_bytes": {
+      "@google/genai": 457600,
+      "@anthropic-ai/sdk": 432548,
+      "openai": 347116,
+      "@opentelemetry/api": 10007,
+      "fast-sha256": 6183,
+      "retry": 3539,
+      "@stablelib/base64": 3523,
+      "standardwebhooks": 3013
+    },
+    "sdk_sub_bytes": {
+      "core/lib": 455644,
+      "resources/beta": 201102,
+      "resources/organization": 39747,
+      "resources/admin": 33235,
+      "resources/messages": 6732,
+      "resources/skills": 5253,
+      "resources/vector-stores": 4182,
+      "resources/fine-tuning": 3094,
+      "resources/files.mjs": 2739,
+      "resources/user-profiles": 2653
+    }
+  },
+  {
+    "name": "vercel-ai-openai",
+    "default_raw_kib": 1953.27,
+    "default_gzip_kib": 327.97,
+    "minified_raw_kib": 1068.19,
+    "minified_gzip_kib": 243.65,
+    "esbuild_min_bytes": 1047455,
+    "by_pkg_bytes": {
+      "zod": 458361,
+      "@ai-sdk/openai": 281194,
+      "ai": 111762,
+      "@ai-sdk/gateway": 92467,
+      "@ai-sdk/provider-utils": 91144,
+      "@ai-sdk/provider": 5593,
+      "eventsource-parser": 3756,
+      "@vercel/oidc": 2334
+    }
+  },
+  {
+    "name": "vercel-ai-anthropic",
+    "default_raw_kib": 1750.0,
+    "default_gzip_kib": 298.01,
+    "minified_raw_kib": 961.59,
+    "minified_gzip_kib": 218.34,
+    "esbuild_min_bytes": 942367,
+    "by_pkg_bytes": {
+      "zod": 458359,
+      "@ai-sdk/anthropic": 160620,
+      "ai": 111759,
+      "@ai-sdk/provider-utils": 106775,
+      "@ai-sdk/gateway": 92499,
+      "@ai-sdk/provider": 5404,
+      "eventsource-parser": 3751,
+      "@vercel/oidc": 2334
+    }
+  },
+  {
+    "name": "vercel-ai-both",
+    "default_raw_kib": 2342.25,
+    "default_gzip_kib": 391.77,
+    "minified_raw_kib": 1256.47,
+    "minified_gzip_kib": 285.87,
+    "esbuild_min_bytes": 1234592,
+    "by_pkg_bytes": {
+      "zod": 458434,
+      "@ai-sdk/openai": 281340,
+      "@ai-sdk/anthropic": 160722,
+      "@ai-sdk/provider-utils": 116554,
+      "ai": 111832,
+      "@ai-sdk/gateway": 92503,
+      "@ai-sdk/provider": 6179,
+      "eventsource-parser": 3751
+    }
+  },
+  {
+    "name": "vercel-ai-both+tool+zod",
+    "default_raw_kib": 2342.54,
+    "default_gzip_kib": 391.85,
+    "minified_raw_kib": 1256.62,
+    "minified_gzip_kib": 285.95,
+    "esbuild_min_bytes": 1234724,
+    "by_pkg_bytes": {
+      "zod": 458434,
+      "@ai-sdk/openai": 281340,
+      "@ai-sdk/anthropic": 160722,
+      "@ai-sdk/provider-utils": 116554,
+      "ai": 111832,
+      "@ai-sdk/gateway": 92503,
+      "@ai-sdk/provider": 6179,
+      "eventsource-parser": 3751
+    }
+  }
+]

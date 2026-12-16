@@ -1,0 +1,18 @@
+{
+  "name": "llm-sdk-weight-bench-ts",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "openai": "7.76.0",
+    "@anthropic-ai/sdk": "1.21.0",
+    "@google/genai": "3.10.0",
+    "ai": "7.1.8",
+    "@ai-sdk/openai": "4.0.137",
+    "@ai-sdk/anthropic": "4.0.122",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "4.174.0",
+    "esbuild": "0.27.3"
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "name": "bare-ureq",
+    "release_bytes": 5638040,
+    "stripped_lto_bytes": 4580424,
+    "dep_crates": 102,
+    "release_t_symbols": 5983,
+    "strip_text_bytes": 3243076,
+    "strip_rodata_bytes": 724662,
+    "strip_eh_frame_bytes": 228156
+  },
+  {
+    "name": "bare-reqwest",
+    "release_bytes": 6991960,
+    "stripped_lto_bytes": 5236896,
+    "dep_crates": 154,
+    "release_t_symbols": 7987,
+    "strip_text_bytes": 3699530,
+    "strip_rodata_bytes": 786102,
+    "strip_eh_frame_bytes": 283812
+  },
+  {
+    "name": "async-openai-responses",
+    "release_bytes": 10105600,
+    "stripped_lto_bytes": 7199016,
+    "dep_crates": 194,
+    "release_t_symbols": 11263,
+    "strip_text_bytes": 5337930,
+    "strip_rodata_bytes": 876214,
+    "strip_eh_frame_bytes": 369932
+  },
+  {
+    "name": "async-openai-full",
+    "release_bytes": 10299864,
+    "stripped_lto_bytes": 7199016,
+    "dep_crates": 207,
+    "release_t_symbols": 12021,
+    "strip_text_bytes": 5339850,
+    "strip_rodata_bytes": 876214,
+    "strip_eh_frame_bytes": 369932
+  },
+  {
+    "name": "genai",
+    "release_bytes": 10226848,
+    "stripped_lto_bytes": 7431920,
+    "dep_crates": 247,
+    "release_t_symbols": 11145,
+    "strip_text_bytes": 5201055,
+    "strip_rodata_bytes": 1101520,
+    "strip_eh_frame_bytes": 380624
+  },
+  {
+    "name": "rig-core",
+    "release_bytes": 12896784,
+    "stripped_lto_bytes": 9603144,
+    "dep_crates": 240,
+    "release_t_symbols": 13066,
+    "strip_text_bytes": 5897823,
+    "strip_rodata_bytes": 2375376,
+    "strip_eh_frame_bytes": 469776
+  }
+]

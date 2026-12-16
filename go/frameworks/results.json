@@ -1,0 +1,44 @@
+[
+  {
+    "name": "bare-anthropic-http",
+    "default_bytes": 9788097,
+    "stripped_bytes": 6643872,
+    "sdk_t_symbols": 0,
+    "unused_service_hits": 0
+  },
+  {
+    "name": "handlefunc+slog",
+    "default_bytes": 82847189,
+    "stripped_bytes": 57528480,
+    "sdk_t_symbols": 85805,
+    "unused_service_hits": 3
+  },
+  {
+    "name": "handlefunc+fmt",
+    "default_bytes": 82853093,
+    "stripped_bytes": 57528480,
+    "sdk_t_symbols": 85805,
+    "unused_service_hits": 3
+  },
+  {
+    "name": "chi-get-typed",
+    "default_bytes": 42665384,
+    "stripped_bytes": 29020320,
+    "sdk_t_symbols": 38623,
+    "unused_service_hits": 0
+  },
+  {
+    "name": "gin-typed-no-user-tpl",
+    "default_bytes": 43988572,
+    "stripped_bytes": 29831328,
+    "sdk_t_symbols": 30036,
+    "unused_service_hits": 0
+  },
+  {
+    "name": "gin-ctx-set-no-user-tpl",
+    "default_bytes": 43997610,
+    "stripped_bytes": 29839520,
+    "sdk_t_symbols": 30036,
+    "unused_service_hits": 0
+  }
+]

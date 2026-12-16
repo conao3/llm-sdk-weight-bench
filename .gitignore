@@ -1,0 +1,4 @@
+**/bin_*
+**/node_modules/
+**/out/
+**/target/
