@@ -1,3 +1,5 @@
+![LLM SDK binary and bundle size benchmarks](docs/assets/banner.png)
+
 # llm-sdk-weight-bench
 
 Reproducible binary and bundle size benchmarks for OpenAI, Anthropic, Google GenAI, and multi-provider LLM SDKs across Go, TypeScript (Cloudflare Workers), and Rust.
