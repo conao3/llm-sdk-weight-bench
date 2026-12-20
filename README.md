@@ -1,4 +1,4 @@
-![LLM SDK binary and bundle size benchmarks](docs/assets/banner.png)
+![llm-sdk-weight-bench: LLM SDK binary and bundle size benchmarks](docs/assets/banner.png)
 
 # llm-sdk-weight-bench
 
