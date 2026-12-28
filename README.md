@@ -40,3 +40,7 @@ Each target measures minimal client programs built with locked dependencies acro
 ## Output
 
 Each language directory writes its collected size measurements as JSON files alongside the benchmark scripts so results can be diffed or charted across SDK releases.
+
+## License
+
+Licensed under the [Apache-2.0](LICENSE) License.
