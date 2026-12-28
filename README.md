@@ -1,55 +1,42 @@
-![llm-sdk-weight-bench: LLM SDK binary and bundle size benchmarks](docs/assets/banner.png)
+<p align="center"><img src="docs/assets/banner.png" alt="llm-sdk-weight-bench: LLM SDK binary and bundle size benchmarks" width="880"></p>
+<p align="center"><strong>Reproducible binary and bundle size benchmarks for LLM SDKs across Go, TypeScript, and Rust</strong></p>
+<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#benchmarks">Benchmarks</a> | <a href="#output">Output</a></p>
 
 # llm-sdk-weight-bench
 
-Reproducible binary and bundle size benchmarks for OpenAI, Anthropic, Google GenAI, and multi-provider LLM SDKs across Go, TypeScript (Cloudflare Workers), and Rust.
+Choosing an LLM SDK for compiled binaries or edge runtimes has a direct impact on artifact weight, cold-start times, and bundle budgets, yet provider docs rarely compare sizes under identical build settings. `llm-sdk-weight-bench` provides reproducible binary and bundle size benchmarks for OpenAI, Anthropic, Google GenAI, and multi-provider SDKs across Go, TypeScript Cloudflare Workers, and Rust.
 
-## Reproduction Commands
+## Quick Start
 
-### Go (`go1.27.4`, `CGO_ENABLED=0 GOOS=linux GOARCH=amd64`)
+Run the Go extended benchmark suite:
 
-1. Web server 4 patterns (`go/web/`):
-   ```sh
-   cd go/web
-   for f in handler_notpl handlefunc ctx_withvalue handler; do
-     CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -o "bin_$f" "$f.go"
-     CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -ldflags="-s -w" -o "bin_${f}_s" "$f.go"
-   done
-   ```
-2. Frameworks and logging (`go/frameworks/`, builds all 8 `.go` files using locked `go.mod`/`go.sum`):
-   ```sh
-   python3 go/run_go_extended.py
-   ```
-3. Direct sub-service HTTPS equivalence test (`go/direct-equiv/`):
-   ```sh
-   cd go/direct-equiv && CGO_ENABLED=0 go test -v -count=1 .
-   ```
-4. Before/after SDK versions (`go/before-after/`):
-   ```sh
-   for d in go/before-after/*/; do
-     (cd "$d" && CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -o bin_default . && wc -c bin_default)
-   done
-   ```
-5. Direct sub-service vs `NewClient` size comparison (`go/direct-size/`):
-   ```sh
-   cd go/direct-size
-   for f in client_unrelated direct_unrelated; do
-     CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -mod=readonly -trimpath -buildvcs=false -o "bin_$f" "$f.go" && wc -c "bin_$f"
-   done
-   ```
-
-### TypeScript / Cloudflare Workers (`wrangler 4.174.0`, `esbuild 0.27.3`)
-
-Note: `ts/run_ts.py` regenerates `ts/cases/` from embedded templates before running `wrangler` and `esbuild`.
 ```sh
-cd ts && pnpm install --frozen-lockfile && python3 run_ts.py
+python3 go/run_go_extended.py
 ```
 
-### Rust (`rustc 1.99.1`)
+Run the TypeScript Cloudflare Workers bundle benchmark:
 
-Each directory under `rust/` contains locked `Cargo.toml`, `Cargo.lock`, and `src/main.rs`:
 ```sh
-cd rust/async-openai-full
+cd ts
+pnpm install --frozen-lockfile
+python3 run_ts.py
+```
+
+Build the Rust release and stripped-release targets:
+
+```sh
 cargo build --release --locked
 cargo build --profile release-strip --locked
 ```
+
+## Benchmarks
+
+Each target measures minimal client programs built with locked dependencies across OpenAI, Anthropic, Google GenAI, and multi-provider SDKs:
+
+- `go/`: Go compiled binary size measurements driven by `go/run_go_extended.py`.
+- `ts/`: Cloudflare Workers bundle size measurements using `pnpm install --frozen-lockfile` and `ts/run_ts.py`.
+- `rust/`: Rust compiled binary sizes comparing `--release --locked` and `--profile release-strip --locked`.
+
+## Output
+
+Each language directory writes its collected size measurements as JSON files alongside the benchmark scripts so results can be diffed or charted across SDK releases.
