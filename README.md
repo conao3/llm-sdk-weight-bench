@@ -1,8 +1,8 @@
-<p align="center"><img src="docs/assets/banner.png" alt="llm-sdk-weight-bench: LLM SDK binary and bundle size benchmarks" width="880"></p>
+<p align="center"><img src="docs/assets/banner.png" alt="llm-sdk-weight-bench: Reproducible binary and bundle size benchmarks for LLM SDKs across Go, TypeScript, and Rust" width="880"></p>
 <p align="center"><strong>Reproducible binary and bundle size benchmarks for LLM SDKs across Go, TypeScript, and Rust</strong></p>
-<p align="center"><a href="#quick-start">Quick Start</a> | <a href="#benchmarks">Benchmarks</a> | <a href="#output">Output</a></p>
-
-# llm-sdk-weight-bench
+<p align="center"><a href="LICENSE"><img src="https://img.shields.io/github/license/conao3/llm-sdk-weight-bench" alt="License: Apache-2.0"></a> <a href="https://github.com/conao3/llm-sdk-weight-bench/stargazers"><img src="https://img.shields.io/github/stars/conao3/llm-sdk-weight-bench?style=flat" alt="GitHub stars"></a></p>
+<p align="center"><a href="#quick-start">Quick start</a> | <a href="#benchmarks">Benchmarks</a> | <a href="#output">Output</a> | <a href="#license">License</a></p>
+<h1>llm-sdk-weight-bench</h1>
 
 Choosing an LLM SDK for compiled binaries or edge runtimes has a direct impact on artifact weight, cold-start times, and bundle budgets, yet provider docs rarely compare sizes under identical build settings. `llm-sdk-weight-bench` provides reproducible binary and bundle size benchmarks for OpenAI, Anthropic, Google GenAI, and multi-provider SDKs across Go, TypeScript Cloudflare Workers, and Rust.
 
